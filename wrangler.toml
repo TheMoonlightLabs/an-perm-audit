@@ -1,0 +1,7 @@
+name = "an-app-perm-audit"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-perm-audit.sorcora.com"
+custom_domain = true
